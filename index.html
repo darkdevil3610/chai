@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en" data-zcode-design>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0b0b">
+  <meta name="description" content="Buy Gourav Suresh a chai and support their next project with a direct UPI tip.">
+  <title>Buy me a chai | Gourav Suresh</title>
+  <link rel="icon" href="chai.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="vendor/qrcode.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="shell topbar" aria-label="Main navigation">
+      <a class="brand" href="https://codewithgourav.xyz" aria-label="Gourav Suresh’s portfolio">
+        <span class="brand-mark" aria-hidden="true">GS</span>
+        <span>gouravinnov8or</span>
+      </a>
+      <a class="portfolio-link" href="https://codewithgourav.xyz">
+        Back to portfolio
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg>
+      </a>
+    </nav>
+  </header>
+
+  <main class="shell">
+    <div class="support-layout">
+      <section class="intro" aria-labelledby="title">
+        <p class="eyebrow"><span aria-hidden="true"></span> .Support</p>
+        <h1 id="title">Buy me <em>a chai.</em></h1>
+        <p class="bio">If something I built made your day a little easier, buy me a chai and help fuel my next idea.</p>
+        <div class="profile">
+          <img class="avatar" src="avatar.jpg" alt="" width="46" height="46">
+          <div>
+            <p class="profile-name">Gourav Suresh</p>
+            <p class="profile-role">Full-stack developer</p>
+          </div>
+        </div>
+        <img class="chai-art" src="chai.svg" alt="" width="460" height="284" fetchpriority="low">
+      </section>
+
+      <section class="payment" aria-labelledby="payment-title">
+        <div class="payment-head">
+          <div>
+            <h2 id="payment-title">Send a chai</h2>
+            <p>Pick an amount, then pay with the UPI app you already use.</p>
+          </div>
+          <span class="payment-badge">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m13 2-8 12h6l-1 8 9-12h-6z"/></svg>
+            Direct UPI
+          </span>
+        </div>
+
+        <noscript><p class="warning">Enable JavaScript to choose an amount and generate a UPI payment link.</p></noscript>
+        <div class="payment-body">
+          <div class="fields">
+            <p class="section-label" id="preset-label">Choose an amount</p>
+            <div class="presets" id="presets" role="group" aria-labelledby="preset-label"></div>
+
+            <div class="field">
+              <label for="amt">Amount <span>(INR)</span></label>
+              <div class="amount-field">
+                <span aria-hidden="true">₹</span>
+                <input id="amt" type="number" min="10" max="100000" step="1" inputmode="numeric" aria-describedby="warn">
+              </div>
+              <p class="warning" id="warn" role="status" hidden></p>
+            </div>
+            <div class="field">
+              <label for="donor">Your name <span>(optional)</span></label>
+              <input id="donor" type="text" maxlength="40" autocomplete="name" placeholder="e.g. Anu">
+            </div>
+            <div class="field">
+              <label for="msg">Add a note <span>(optional)</span></label>
+              <textarea id="msg" rows="2" maxlength="80" placeholder="Leave a little hello"></textarea>
+            </div>
+          </div>
+
+          <div class="checkout">
+            <p class="section-label" id="scan-label">Scan to pay</p>
+            <div class="qr" id="qr" role="img" aria-labelledby="scan-label">Loading QR code…</div>
+            <p class="scan-hint">Scan from another device, or pay directly on your phone.</p>
+            <a class="pay" id="pay" role="link" aria-disabled="true">
+              <span id="pay-label">Pay with UPI</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+            </a>
+            <button class="copy" id="copy" type="button" disabled>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+              <span id="copy-label">Copy UPI ID</span>
+            </button>
+            <p class="upi-id" id="upi-id"></p>
+            <p class="visually-hidden" id="copy-status" role="status"></p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="guide" aria-labelledby="guide-title">
+      <h2 id="guide-title">How it works</h2>
+      <ol class="steps" role="list">
+        <li><span aria-hidden="true">01</span><div><h3>Choose an amount</h3><p>Pick a preset or enter your own amount from ₹10.</p></div></li>
+        <li><span aria-hidden="true">02</span><div><h3>Open your UPI app</h3><p>Tap Pay on your phone or scan the QR code from another device.</p></div></li>
+        <li><span aria-hidden="true">03</span><div><h3>Confirm the payment</h3><p>Your tip goes straight to my UPI account.</p></div></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="shell site-footer">
+    <span>Made by Gourav Suresh</span>
+    <a href="https://codewithgourav.xyz">codewithgourav.xyz</a>
+  </footer>
+</body>
+</html>
